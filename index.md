@@ -20,10 +20,11 @@ title: "Koray Tugay"
     <a class="kt-card kt-card--interactive kt-card--padded kt-link-plain" href="/mayor-of-chicago-helper/"><strong>Mayor of Chicago Helper</strong><br><span class="kt-text-muted">A helper app for the board game Mayor of Chicago.</span></a>
     <a class="kt-card kt-card--interactive kt-card--padded kt-link-plain" href="/my-board-game-collection/"><strong>My Board Game Collection</strong><br><span class="kt-text-muted">My board game collection, browsable online.</span></a>
     <a class="kt-card kt-card--interactive kt-card--padded kt-link-plain" href="/my-spotify/"><strong>My Spotify</strong><br><span class="kt-text-muted">A browsable backup of my liked songs, playlists and albums.</span></a>
-    <a class="kt-card kt-card--interactive kt-card--padded kt-link-plain" href="/ns-berlin-helper/"><strong>Next Station Berlin Helper</strong><br><span class="kt-text-muted">A destination card deck companion for the board game Next Station: Berlin.</span></a>
+    <a class="kt-card kt-card--interactive kt-card--padded kt-link-plain" href="/next-station-berlin/"><strong>Next Station Berlin Helper</strong><br><span class="kt-text-muted">A destination card deck companion for the board game Next Station: Berlin.</span></a>
     <a class="kt-card kt-card--interactive kt-card--padded kt-link-plain" href="/ns-london/"><strong>Next Station London</strong><br><span class="kt-text-muted">An AI playing the board game Next Station London.</span></a>
     <a class="kt-card kt-card--interactive kt-card--padded kt-link-plain" href="/next-station-london/"><strong>Next Station London Helper</strong><br><span class="kt-text-muted">A destination card deck companion for the board game Next Station: London.</span></a>
     <a class="kt-card kt-card--interactive kt-card--padded kt-link-plain" href="/next-station-paris/"><strong>Next Station Paris</strong><br><span class="kt-text-muted">A companion app for the board game Next Station: Paris.</span></a>
+    <a class="kt-card kt-card--interactive kt-card--padded kt-link-plain" href="/next-station-tokyo/"><strong>Next Station Tokyo Helper</strong><br><span class="kt-text-muted">A destination card deck companion for the board game Next Station: Tokyo.</span></a>
     <a class="kt-card kt-card--interactive kt-card--padded kt-link-plain" href="/rove-online-claude/"><strong>Rove Online</strong><br><span class="kt-text-muted">A module board for the solo card game ROVE, which only offers moves the rules allow.</span></a>
 </div>
 
