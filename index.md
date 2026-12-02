@@ -63,7 +63,7 @@ title: "Koray Tugay"
     </a>
     <a class="kt-media-card" href="/ns-london/">
         <div class="kt-media-card__media"><img src="/img/ns-london.jpg" alt="" loading="lazy"></div>
-        <div class="kt-media-card__body"><div class="kt-media-card__title">Next Station London</div><div class="kt-media-card__subtitle">An AI playing the board game Next Station London.</div></div>
+        <div class="kt-media-card__body"><div class="kt-media-card__title">Next Station London</div><div class="kt-media-card__subtitle">Play Next Station London against the computer, with the same cards on two maps.</div></div>
     </a>
     <a class="kt-media-card" href="/next-station-london/">
         <div class="kt-media-card__media"><img src="/img/next-station-london.jpg" alt="" loading="lazy"></div>
