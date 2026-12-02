@@ -45,6 +45,10 @@ title: "Koray Tugay"
         <div class="kt-media-card__media"><img src="/img/mayor-of-chicago-helper.jpg" alt="" loading="lazy"></div>
         <div class="kt-media-card__body"><div class="kt-media-card__title">Mayor of Chicago Helper</div><div class="kt-media-card__subtitle">A helper app for the board game Mayor of Chicago.</div></div>
     </a>
+    <a class="kt-media-card" href="/my-board-game-challenge-tracker/">
+        <div class="kt-media-card__media"><img src="/img/my-board-game-challenge-tracker.jpg" alt="" loading="lazy"></div>
+        <div class="kt-media-card__body"><div class="kt-media-card__title">My Board Game Challenges</div><div class="kt-media-card__subtitle">A tracker for the challenges I have beaten in my board games.</div></div>
+    </a>
     <a class="kt-media-card" href="/my-board-game-collection/">
         <div class="kt-media-card__media"><img src="/img/my-board-game-collection.jpg" alt="" loading="lazy"></div>
         <div class="kt-media-card__body"><div class="kt-media-card__title">My Board Game Collection</div><div class="kt-media-card__subtitle">My board game collection, browsable online.</div></div>
