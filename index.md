@@ -9,6 +9,10 @@ title: "Koray Tugay"
 </header>
 
 <div class="kt-grid kt-mb-4" style="--kt-grid-min: 300px; --kt-grid-gap: 20px; --kt-media-height: 200px; --kt-media-position: top">
+    <a class="kt-media-card" href="/biozero-tokyo/">
+        <div class="kt-media-card__media"><img src="/img/biozero-tokyo.jpg" alt="" loading="lazy"></div>
+        <div class="kt-media-card__body"><div class="kt-media-card__title">BioZero: Tokyo</div><div class="kt-media-card__subtitle">A solo version of the zombie survival board game BioZero: Tokyo. Password protected.</div></div>
+    </a>
     <a class="kt-media-card" href="/blocks/">
         <div class="kt-media-card__media"><img src="/img/blocks.jpg" alt="" loading="lazy"></div>
         <div class="kt-media-card__body"><div class="kt-media-card__title">Blocks</div><div class="kt-media-card__subtitle">A 3D block builder that shows how a structure maps to its plan and elevation drawings. Made to help kids think in 3D.</div></div>
